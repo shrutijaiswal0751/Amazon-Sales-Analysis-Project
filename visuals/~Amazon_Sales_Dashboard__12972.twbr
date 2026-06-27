@@ -1,0 +1,2271 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <CascadingFilters />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='amazon_sales_cleaned' inline='true' name='federated.0d37ug706to6gh18xqwgn19mga63' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='amazon_sales_cleaned' name='textscan.026205m19ex7vt1bh6ar61x2uuri'>
+            <connection class='textscan' directory='C:/Users/rajku/Desktop/Amozon_Sales_Anaysis/notebook' filename='amazon_sales_cleaned.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.026205m19ex7vt1bh6ar61x2uuri' name='amazon_sales_cleaned.csv' table='[amazon_sales_cleaned#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='order_id' ordinal='0' />
+            <column datatype='date' name='date' ordinal='1' />
+            <column datatype='string' name='status' ordinal='2' />
+            <column datatype='string' name='fulfilment' ordinal='3' />
+            <column datatype='string' name='sales_channel' ordinal='4' />
+            <column datatype='string' name='ship_service_level' ordinal='5' />
+            <column datatype='string' name='category' ordinal='6' />
+            <column datatype='string' name='size' ordinal='7' />
+            <column datatype='string' name='courier_status' ordinal='8' />
+            <column datatype='integer' name='qty' ordinal='9' />
+            <column datatype='string' name='currency' ordinal='10' />
+            <column datatype='real' name='amount' ordinal='11' />
+            <column datatype='string' name='ship_city' ordinal='12' />
+            <column datatype='string' name='ship_state' ordinal='13' />
+            <column datatype='integer' name='ship_postal_code' ordinal='14' />
+            <column datatype='string' name='ship_country' ordinal='15' />
+            <column datatype='boolean' name='b2b' ordinal='16' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[order_id]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>order_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>status</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fulfilment</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[fulfilment]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>fulfilment</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sales_channel]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>sales_channel</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_service_level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ship_service_level]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>ship_service_level</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[category]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>category</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>size</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[size]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>size</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>courier_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[courier_status]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>courier_status</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>qty</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[qty]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>qty</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>currency</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[currency]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>currency</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>amount</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_city</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ship_city]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>ship_city</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ship_state]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>ship_state</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_postal_code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ship_postal_code]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>ship_postal_code</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ship_country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ship_country]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>ship_country</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>b2b</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[b2b]</local-name>
+            <parent-name>[amazon_sales_cleaned.csv]</parent-name>
+            <remote-alias>b2b</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Monthly Sales' datatype='datetime' name='[Calculation_0532177521221632]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='DATETRUNC(&apos;month&apos;, [date])' />
+      </column>
+      <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([amount])' />
+      </column>
+      <column caption='Count Order' datatype='integer' name='[Calculation_0920853191368707]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([order_id])' />
+      </column>
+      <column caption='Total sold qty' datatype='integer' name='[Calculation_0920853192228869]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([qty])' />
+      </column>
+      <column caption='Average Order value' datatype='real' default-format='c&quot;₹ &quot;#,##0.00;&quot;₹ &quot;-#,##0.00' name='[Calculation_0920853193736198]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([amount]) / COUNTD([order_id])' />
+      </column>
+      <column caption='amazon_sales_cleaned.csv' datatype='table' name='[__tableau_internal_object_id__].[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]' role='measure' type='quantitative' />
+      <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+      <column caption='B2B' datatype='boolean' name='[b2b]' role='dimension' type='nominal' />
+      <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+      <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+      <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+      <column datatype='date' name='[date]' role='dimension' type='ordinal' />
+      <column caption='Fulfilment' datatype='string' name='[fulfilment]' role='dimension' type='nominal' />
+      <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+      <column caption='Qty' datatype='integer' name='[qty]' role='measure' type='quantitative' />
+      <column caption='Sales Channel' datatype='string' name='[sales_channel]' role='dimension' type='nominal' />
+      <column caption='Ship City' datatype='string' name='[ship_city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Ship Country' datatype='string' name='[ship_country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Ship Postal Code' datatype='integer' name='[ship_postal_code]' role='dimension' type='ordinal' />
+      <column caption='Ship Service Level' datatype='string' name='[ship_service_level]' role='dimension' type='nominal' />
+      <column caption='Ship State' datatype='string' name='[ship_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Size' datatype='string' name='[size]' role='dimension' type='nominal' />
+      <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+      <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+      <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+      <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:ok]' pivot='key' type='ordinal' />
+      <group caption='Action (Category)' hidden='true' name='[Action (Category)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[category]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Courier Status)' hidden='true' name='[Action (Courier Status)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[courier_status]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (MONTH(date))' hidden='true' name='[Action (MONTH(date))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[tmn:date:ok]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Ship State)' hidden='true' name='[Action (Ship State)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[ship_state]' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='ship_country, ship_state, ship_city'>
+          <field>[ship_country]</field>
+          <field>[ship_state]</field>
+          <field>[ship_city]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1s90mpx0xb4ix41729ev71jnb8g0.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/13/2026 03:13:39 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>order_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[order_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>order_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>120454</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>91</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>status</remote-alias>
+              <ordinal>2</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>fulfilment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[fulfilment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>fulfilment</remote-alias>
+              <ordinal>3</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sales_channel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sales_channel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sales_channel</remote-alias>
+              <ordinal>4</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ship_service_level</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ship_service_level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ship_service_level</remote-alias>
+              <ordinal>5</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>category</remote-alias>
+              <ordinal>6</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>size</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[size]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>size</remote-alias>
+              <ordinal>7</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>courier_status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[courier_status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>courier_status</remote-alias>
+              <ordinal>8</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>qty</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[qty]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>qty</remote-alias>
+              <ordinal>9</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>currency</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[currency]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>currency</remote-alias>
+              <ordinal>10</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>amount</remote-alias>
+              <ordinal>11</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1826</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ship_city</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ship_city]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ship_city</remote-alias>
+              <ordinal>12</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4092</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ship_state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ship_state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ship_state</remote-alias>
+              <ordinal>13</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>67</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ship_postal_code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ship_postal_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ship_postal_code</remote-alias>
+              <ordinal>14</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9184</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ship_country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ship_country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ship_country</remote-alias>
+              <ordinal>15</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>b2b</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[b2b]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>b2b</remote-alias>
+              <ordinal>16</ordinal>
+              <family>amazon_sales_cleaned.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:courier_status:nk]' palette='purple_10_0' type='palette'>
+            <map to='#7c4d79'>
+              <bucket>&quot;Unshipped&quot;</bucket>
+            </map>
+            <map to='#bc86a9'>
+              <bucket>&quot;Shipped&quot;</bucket>
+            </map>
+            <map to='#eec9e5'>
+              <bucket>&quot;On The Way&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:status:nk]' palette='purple_pink_gray_10_0' type='palette'>
+            <map to='#7c7270'>
+              <bucket>&quot;Shipped - Picked Up&quot;</bucket>
+            </map>
+            <map to='#8074a8'>
+              <bucket>&quot;Cancelled&quot;</bucket>
+            </map>
+            <map to='#9b93c9'>
+              <bucket>&quot;Shipped - Lost In Transit&quot;</bucket>
+            </map>
+            <map to='#9c9290'>
+              <bucket>&quot;Shipped - Damaged&quot;</bucket>
+            </map>
+            <map to='#b173a0'>
+              <bucket>&quot;Shipped - Returned To Seller&quot;</bucket>
+            </map>
+            <map to='#c46487'>
+              <bucket>&quot;Pending - Waiting For Pick Up&quot;</bucket>
+            </map>
+            <map to='#c5bfbe'>
+              <bucket>&quot;Shipped - Delivered To Buyer&quot;</bucket>
+            </map>
+            <map to='#c6c1f0'>
+              <bucket>&quot;Pending&quot;</bucket>
+            </map>
+            <map to='#c799bc'>
+              <bucket>&quot;Shipped - Returning To Seller&quot;</bucket>
+            </map>
+            <map to='#ddb5d5'>
+              <bucket>&quot;Shipped - Out For Delivery&quot;</bucket>
+            </map>
+            <map to='#f498b6'>
+              <bucket>&quot;Shipped - Rejected By Buyer&quot;</bucket>
+            </map>
+            <map to='#ffbed1'>
+              <bucket>&quot;Shipped&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='amazon_sales_cleaned.csv' id='amazon_sales_cleaned.csv_50AF1A4FBC6142939B041F0C462295A4'>
+            <properties context=''>
+              <relation connection='textscan.026205m19ex7vt1bh6ar61x2uuri' name='amazon_sales_cleaned.csv' table='[amazon_sales_cleaned#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='order_id' ordinal='0' />
+                  <column datatype='date' name='date' ordinal='1' />
+                  <column datatype='string' name='status' ordinal='2' />
+                  <column datatype='string' name='fulfilment' ordinal='3' />
+                  <column datatype='string' name='sales_channel' ordinal='4' />
+                  <column datatype='string' name='ship_service_level' ordinal='5' />
+                  <column datatype='string' name='category' ordinal='6' />
+                  <column datatype='string' name='size' ordinal='7' />
+                  <column datatype='string' name='courier_status' ordinal='8' />
+                  <column datatype='integer' name='qty' ordinal='9' />
+                  <column datatype='string' name='currency' ordinal='10' />
+                  <column datatype='real' name='amount' ordinal='11' />
+                  <column datatype='string' name='ship_city' ordinal='12' />
+                  <column datatype='string' name='ship_state' ordinal='13' />
+                  <column datatype='integer' name='ship_postal_code' ordinal='14' />
+                  <column datatype='string' name='ship_country' ordinal='15' />
+                  <column datatype='boolean' name='b2b' ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.0d37ug706to6gh18xqwgn19mga63'>
+      <datasources>
+        <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+        <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+        <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]'>
+        <groupfilter expression='CONTAINS(LOWER([courier_status]), LOWER(&apos;all&apos;))' function='filter' user:ui-enumeration='inclusive' user:ui-pattern-include-all-when-empty='true' user:ui-pattern_text='all' user:ui-pattern_type='contains'>
+          <groupfilter function='level-members' level='[none:courier_status:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+        </groupfilter>
+        <target field='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Average Order value'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#e15759' fontname='Tableau Semibold' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Average Order value' datatype='real' default-format='c&quot;₹ &quot;#,##0.00;&quot;₹ &quot;-#,##0.00' name='[Calculation_0920853193736198]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([amount]) / COUNTD([order_id])' />
+            </column>
+            <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0920853193736198]' derivation='User' name='[usr:Calculation_0920853193736198:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' data-class='total' scope='cols' value='14' />
+            <format attr='font-family' data-class='total' scope='cols' value='Tableau Semibold' />
+            <format attr='font-weight' data-class='total' scope='cols' value='normal' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='vertical-align' scope='cols' value='center' />
+            <format attr='font-size' scope='cols' value='14' />
+            <format attr='font-family' scope='cols' value='Tableau Semibold' />
+            <format attr='color' scope='cols' value='#333333' />
+            <format attr='font-weight' scope='cols' value='bold' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='subtotal' scope='cols' value='#00000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='14' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#555555' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853193736198:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4A0C08E7-8DE5-4057-B448-DA2A34F064DF}' />
+    </worksheet>
+    <worksheet name='B2B VS B2C Revenue'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#b07aa1' fontname='Tableau Semibold'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([amount])' />
+            </column>
+            <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+            <column caption='B2B' datatype='boolean' name='[b2b]' role='dimension' type='nominal' />
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[b2b]' derivation='None' name='[none:b2b:nk]' pivot='key' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0920853190406146]' derivation='User' name='[usr:Calculation_0920853190406146:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:b2b:nk]'>
+            <groupfilter function='level-members' level='[none:b2b:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='quantitative' column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' included-values='in-range'>
+            <min>588972.78999999992</min>
+            <max>77590831.090000093</max>
+          </filter>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:b2b:nk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dad0cb' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='9' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#e15759' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</rows>
+        <cols>[federated.0d37ug706to6gh18xqwgn19mga63].[none:b2b:nk]</cols>
+      </table>
+      <simple-id uuid='{BA3AD2A5-A2E1-41A8-9926-E03CDA591A36}' />
+    </worksheet>
+    <worksheet name='Courier Status Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#b07aa1' fontname='Tableau Semibold'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Count Order' datatype='integer' name='[Calculation_0920853191368707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([order_id])' />
+            </column>
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ship_state]' derivation='None' name='[none:ship_state:nk]' pivot='key' type='nominal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column caption='Ship State' datatype='string' name='[ship_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Calculation_0920853191368707]' derivation='User' name='[usr:Calculation_0920853191368707:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Andaman &amp; Nicobar&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Andhra Pradesh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Ar&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Arunachal Pradesh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Assam&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Bihar&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Chandigarh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Chhattisgarh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Dadra And Nagar&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Delhi&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Goa&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Gujarat&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Haryana&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Himachal Pradesh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Jammu &amp; Kashmir&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Jharkhand&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Karnataka&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Kerala&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Ladakh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Lakshadweep&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Madhya Pradesh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Maharashtra&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Manipur&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Meghalaya&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Mizoram&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Nagaland&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;New Delhi&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Nl&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Odisha&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Orissa&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Pb&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Pondicherry&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Puducherry&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Punjab&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Punjab/Mohali/Zirakpur&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Rajasthan&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Rajshthan&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Rajsthan&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Rj&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Sikkim&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Tamil Nadu&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Telangana&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Tripura&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Unknown&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Uttar Pradesh&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;Uttarakhand&quot;' />
+              <groupfilter function='member' level='[none:ship_state:nk]' member='&quot;West Bengal&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dad0cb' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]' />
+              <wedge-size column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853191368707:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='auto' />
+                <format attr='font-size' value='9' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E7971646-CA4B-4A30-8A81-5E0CC00F6C54}' />
+    </worksheet>
+    <worksheet name='Monthly Sales Trand'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#b07aa1' fontname='Tableau Semibold'>Monthly Revenue Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([amount])' />
+            </column>
+            <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column datatype='date' name='[date]' role='dimension' type='ordinal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0920853190406146]' derivation='User' name='[usr:Calculation_0920853190406146:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]' included-values='in-range'>
+            <min>#2022-05-08 00:00:00#</min>
+          </filter>
+          <filter class='quantitative' column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='width' field='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' value='100' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-size' field='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' value='10' />
+            <format attr='color' field='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' value='#000000' />
+            <format attr='font-size' field='[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]' value='10' />
+            <format attr='color' field='[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]' value='#000000' />
+            <format attr='font-weight' field='[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]' value='bold' />
+            <format attr='color' value='#9d7660' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dad0cb' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#9d7660' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#e1575c' />
+                <format attr='mark-markers-mode' value='none' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</rows>
+        <cols>[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]</cols>
+      </table>
+      <simple-id uuid='{D5E079D6-3218-4205-B5E2-B0C392DA23A4}' />
+    </worksheet>
+    <worksheet name='Order Status Distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#b07aa1'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Count Order' datatype='integer' name='[Calculation_0920853191368707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([order_id])' />
+            </column>
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0920853191368707]' derivation='User' name='[usr:Calculation_0920853191368707:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]'>
+            <groupfilter function='level-members' level='[none:status:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dad0cb' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]' />
+              <wedge-size column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853191368707:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E1E39946-C45D-496A-88BA-128765D77A0E}' />
+    </worksheet>
+    <worksheet name='Orders By Fullfillment Method'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#b07aa1' fontname='Tableau Semibold'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Count Order' datatype='integer' name='[Calculation_0920853191368707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([order_id])' />
+            </column>
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column caption='Fulfilment' datatype='string' name='[fulfilment]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[fulfilment]' derivation='None' name='[none:fulfilment:nk]' pivot='key' type='nominal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0920853191368707]' derivation='User' name='[usr:Calculation_0920853191368707:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:fulfilment:nk]'>
+            <groupfilter function='level-members' level='[none:fulfilment:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:fulfilment:nk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dad0cb' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.57071822881698608' />
+                <format attr='mark-color' value='#e15759' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0d37ug706to6gh18xqwgn19mga63].[none:fulfilment:nk]</rows>
+        <cols>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853191368707:qk]</cols>
+      </table>
+      <simple-id uuid='{8010FE83-0F38-4DB0-9C64-37ABC56E36F9}' />
+    </worksheet>
+    <worksheet lock-quick-filters='true' name='Sales By Category'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#c290b4' fontname='Yu Gothic UI Semibold'>Revenue by Category</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([amount])' />
+            </column>
+            <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+            <column caption='Category' datatype='string' name='[category]' role='dimension' type='nominal' />
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0920853190406146]' derivation='User' name='[usr:Calculation_0920853190406146:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' included-values='in-range-or-null'>
+            <max>39074570.360000014</max>
+          </filter>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dad0cb' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='9' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f17b79' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</rows>
+        <cols>[federated.0d37ug706to6gh18xqwgn19mga63].[none:category:nk]</cols>
+      </table>
+      <simple-id uuid='{6F4411AD-992A-4FC3-9084-BC3F1B851748}' />
+    </worksheet>
+    <worksheet name='Top 10 State By Revenue'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#b07aa1' fontname='Tableau Semibold'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([amount])' />
+            </column>
+            <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ship_state]' derivation='None' name='[none:ship_state:nk]' pivot='key' type='nominal' />
+            <column caption='Ship State' datatype='string' name='[ship_state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Calculation_0920853190406146]' derivation='User' name='[usr:Calculation_0920853190406146:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='[Calculation_0920853190406146]' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:ship_state:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <filter class='quantitative' column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' included-values='in-range-or-null'>
+            <min>399.0</min>
+            <max>8525671.0</max>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</column>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#f17b79' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]</rows>
+        <cols>[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]</cols>
+      </table>
+      <simple-id uuid='{0B8034B0-DD44-4616-AC49-23E438B0ED8D}' />
+    </worksheet>
+    <worksheet name='Total Revenue'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#e15759' fontname='Tableau Semibold' fontsize='14'>Total Revenue</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([amount])' />
+            </column>
+            <column caption='Amount' datatype='real' datatype-customized='true' default-format='n#,##0,,.0M;(#,##0,,.0M)' name='[amount]' role='measure' type='quantitative' />
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0920853190406146]' derivation='User' name='[usr:Calculation_0920853190406146:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='vertical-align' value='center' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#555555' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='12' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-width' value='0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-width' value='0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A853D8DA-FED5-4492-83D2-4C69EB2B287D}' />
+    </worksheet>
+    <worksheet name='Total Sold Qty'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#e15759' fontname='Tableau Semibold' fontsize='14'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Total sold qty' datatype='integer' name='[Calculation_0920853192228869]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([qty])' />
+            </column>
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column caption='Qty' datatype='integer' name='[qty]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0920853192228869]' derivation='User' name='[usr:Calculation_0920853192228869:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='14' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#555555' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853192228869:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{1C15AABB-FCD1-44F0-A4B2-50F8D67E1CFC}' />
+    </worksheet>
+    <worksheet name='Total orders'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#e15759' fontname='Tableau Semibold' fontsize='14'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+            <column caption='Count Order' datatype='integer' name='[Calculation_0920853191368707]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([order_id])' />
+            </column>
+            <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+            <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0920853191368707]' derivation='User' name='[usr:Calculation_0920853191368707:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='14' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#555555' />
+            <format attr='font-family' value='Tableau Semibold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853191368707:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C7B3B127-5BCD-439A-B4EB-5E254F7C3F71}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Amazon Sales Dashboard'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='amazon_sales_cleaned' name='federated.0d37ug706to6gh18xqwgn19mga63' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0d37ug706to6gh18xqwgn19mga63'>
+        <column caption='Total Ammount' datatype='real' default-format='c&quot;₹ &quot;#,##0,,.00M;&quot;₹ &quot;-#,##0,,.00M' name='[Calculation_0920853190406146]' role='measure' type='quantitative'>
+          <calculation class='tableau' formula='SUM([amount])' />
+        </column>
+        <column caption='B2B' datatype='boolean' name='[b2b]' role='dimension' type='nominal' />
+        <column caption='Courier Status' datatype='string' name='[courier_status]' role='dimension' type='nominal' />
+        <column datatype='date' name='[date]' role='dimension' type='ordinal' />
+        <column caption='Fulfilment' datatype='string' name='[fulfilment]' role='dimension' type='nominal' />
+        <column-instance column='[b2b]' derivation='None' name='[none:b2b:nk]' pivot='key' type='nominal' />
+        <column-instance column='[courier_status]' derivation='None' name='[none:courier_status:nk]' pivot='key' type='nominal' />
+        <column-instance column='[fulfilment]' derivation='None' name='[none:fulfilment:nk]' pivot='key' type='nominal' />
+        <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+        <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+        <column-instance column='[date]' derivation='Month-Trunc' name='[tmn:date:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Calculation_0920853190406146]' derivation='User' name='[usr:Calculation_0920853190406146:qk]' pivot='key' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='98973' id='1' is-centered='0' is-scaled='1' param='Image/Picture2.png' type-v2='bitmap' w='99307' x='87' y='514'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='7705' id='2' is-centered='0' is-scaled='1' param='Image/Picture3.png' type-v2='bitmap' w='15931' x='87' y='685' />
+        <zone h='90240' id='8' is-centered='0' param='Image/Picture1.png' type-v2='bitmap' w='17749' x='87' y='9760' />
+        <zone h='18493' id='9' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='17143' x='87' y='10959' />
+        <zone h='18493' id='10' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='16710' x='173' y='31164' />
+        <zone h='20205' id='11' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='16970' x='173' y='52055' />
+        <zone h='20548' id='12' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='16797' x='260' y='73116' />
+        <zone forceUpdate='true' h='5137' id='14' type-v2='text' w='32035' x='30216' y='3425'>
+          <formatted-text>
+            <run bold='true' fontcolor='#e15759' fontname='Sitka Subheading Semibold' fontsize='20'>AMAZON SALES DASHBOARD</run>
+          </formatted-text>
+        </zone>
+        <zone h='15240' id='15' name='Total Revenue' w='14199' x='1472' y='12329' />
+        <zone h='12671' id='16' name='Total orders' w='14805' x='1126' y='33048' />
+        <zone h='13527' id='17' name='Total Sold Qty' w='15065' x='1039' y='55137' />
+        <zone h='14897' id='18' name='Average Order value' w='14978' x='1039' y='75000' />
+        <zone h='4966' id='19' is-scaled='1' param='Image/Back button.png' type-v2='bitmap' w='6320' x='1472' y='94349' />
+        <zone h='4623' id='20' is-scaled='1' param='Image/Button.png' type-v2='bitmap' w='6753' x='8831' y='94692' />
+        <zone h='38185' id='21' name='Sales By Category' w='27100' x='17835' y='9418'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='49658' id='22' name='Top 10 State By Revenue' w='26147' x='72554' y='48801'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='27226' id='23' name='Courier Status Distribution' w='34459' x='38182' y='48973'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='13185' id='24' name='Courier Status Distribution' pane-specification-id='0' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]' type-v2='color' w='7965' x='43290' y='61130' />
+        <zone h='46062' id='25' name='B2B VS B2C Revenue' w='19827' x='17922' y='53253'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='23801' id='26' name='Orders By Fullfillment Method' w='34545' x='38095' y='76027'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='39212' id='27' name='Order Status Distribution' w='28485' x='70736' y='9075'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='15753' id='28' name='Order Status Distribution' pane-specification-id='0' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]' type-v2='color' w='7619' x='90390' y='30308' />
+        <zone h='36301' id='35' name='Monthly Sales Trand' w='26753' x='45455' y='8904'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#dad0cb' />
+          </zone-style>
+        </zone>
+        <zone h='7363' id='38' mode='pattern' name='Courier Status Distribution' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]' type-v2='filter' values='database' w='27446' x='70823' y='685' />
+        <zone h='4623' id='39' mode='checkdropdown' name='Orders By Fullfillment Method' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:fulfilment:nk]' type-v2='filter' values='database' w='10736' x='56190' y='82877' />
+        <zone h='10788' id='40' name='Sales By Category' param='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' show-null-ctrls='false' show-reldate-picker='false' type-v2='filter' values='relevant' w='6926' x='37489' y='14726' />
+        <zone h='12500' id='41' mode='dropdown' name='B2B VS B2C Revenue' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:b2b:nk]' type-v2='filter' values='database' w='5368' x='31948' y='66610' />
+        <zone h='6164' id='42' name='Monthly Sales Trand' param='[federated.0d37ug706to6gh18xqwgn19mga63].[tmn:date:qk]' show-null-ctrls='false' show-reldate-picker='false' type-v2='filter' values='database' w='8052' x='59307' y='29110' />
+        <zone h='4966' id='43' mode='dropdown' name='Order Status Distribution' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]' type-v2='filter' values='database' w='9351' x='87359' y='14897' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='4050' minheight='4050' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='37' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97260' id='36' param='vert' type-v2='layout-flow' w='98614' x='693' y='1370'>
+                <zone fixed-size='280' h='97603' id='1' is-centered='0' is-fixed='true' is-scaled='1' param='Image/Picture2.png' type-v2='bitmap' w='99307' x='87' y='1884'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='62' h='7705' id='2' is-centered='0' is-fixed='true' is-scaled='1' param='Image/Picture3.png' type-v2='bitmap' w='15931' x='87' y='1884'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='5137' id='14' type-v2='text' w='32035' x='30216' y='3425'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#e15759' fontname='Sitka Subheading Semibold' fontsize='20'>AMAZON SALES DASHBOARD</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39212' id='27' is-fixed='true' name='Order Status Distribution' w='28485' x='70736' y='9075'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone h='15753' id='28' name='Order Status Distribution' pane-specification-id='0' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]' type-v2='color' w='7619' x='90390' y='30308'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='38185' id='21' is-fixed='true' name='Sales By Category' w='27100' x='17835' y='9418'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='90240' id='8' is-centered='0' is-fixed='true' param='Image/Picture1.png' type-v2='bitmap' w='17749' x='87' y='9760'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='35445' id='35' is-fixed='true' name='Monthly Sales Trand' w='26234' x='44502' y='10103'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='148' h='18493' id='9' is-fixed='true' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='17143' x='87' y='10959'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='122' h='15240' id='15' is-fixed='true' name='Total Revenue' w='14199' x='1472' y='12329'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='148' h='18493' id='10' is-fixed='true' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='16710' x='173' y='31164'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='102' h='12671' id='16' is-fixed='true' name='Total orders' w='14805' x='1126' y='33048'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49658' id='22' is-fixed='true' name='Top 10 State By Revenue' w='26147' x='72554' y='48801'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='218' h='27226' id='23' is-fixed='true' name='Courier Status Distribution' w='34459' x='38182' y='48973'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone h='13185' id='24' name='Courier Status Distribution' pane-specification-id='0' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]' type-v2='color' w='7965' x='43290' y='61130'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='162' h='20205' id='11' is-fixed='true' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='16970' x='173' y='52055'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46062' id='25' is-fixed='true' name='B2B VS B2C Revenue' w='19827' x='17922' y='53253'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='108' h='13527' id='17' is-fixed='true' name='Total Sold Qty' w='15065' x='1039' y='55137'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='164' h='20548' id='12' is-fixed='true' is-scaled='1' param='Image/Picture5 1 (1).png' type-v2='bitmap' w='16797' x='260' y='73116'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='119' h='14897' id='18' is-fixed='true' name='Average Order value' w='14978' x='1039' y='75000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='191' h='23801' id='26' is-fixed='true' name='Orders By Fullfillment Method' w='34545' x='38095' y='76027'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dad0cb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='40' h='4966' id='19' is-fixed='true' is-scaled='1' param='Image/Back button.png' type-v2='bitmap' w='6320' x='1472' y='94349'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='37' h='4623' id='20' is-fixed='true' is-scaled='1' param='Image/Button.png' type-v2='bitmap' w='6753' x='8831' y='94692'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{AC4EB7B1-1E86-4487-8132-E432885F3BD9}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Total Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+      </viewpoint>
+      <simple-id uuid='{C0C8896D-8CD6-4D77-8060-51DD57547498}' />
+    </window>
+    <window class='worksheet' name='Total orders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2F39E95D-44DB-43E1-9B8F-7D6C1F34D80E}' />
+    </window>
+    <window class='worksheet' name='Total Sold Qty'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{021124DA-BEF9-44CC-AB82-CA2FEA176E51}' />
+    </window>
+    <window class='worksheet' name='Average Order value'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ED8357AB-C97F-4032-9669-DBAFF79EEB39}' />
+    </window>
+    <window class='worksheet' name='Monthly Sales Trand'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{1CA029E6-79F1-45FE-BBB3-21A60F90CC47}' />
+    </window>
+    <window class='worksheet' name='Sales By Category'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='marks' />
+            <card type='filters' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D7B2CCFD-86F3-498C-9C3D-DA0ACD5CCE4C}' />
+    </window>
+    <window class='worksheet' name='Top 10 State By Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0d37ug706to6gh18xqwgn19mga63].[usr:Calculation_0920853190406146:qk]' show-domain='false' show-null-ctrls='false' size='44' type='filter' />
+            <card param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]' size='399' type='filter' values='cascading' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{9896D059-CAF1-49FB-99C4-DAE8885E7F50}' />
+    </window>
+    <window class='worksheet' name='Order Status Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:status:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{AC5BEAC9-C9E8-4400-9334-84671C7D1933}' />
+    </window>
+    <window class='worksheet' name='Orders By Fullfillment Method'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{EA2F45F3-3200-49A2-93CA-DA201F5C8A4D}' />
+    </window>
+    <window class='worksheet' name='Courier Status Distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='checkdropdown' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:ship_state:nk]' type='filter' values='cascading' />
+            <card pane-specification-id='0' param='[federated.0d37ug706to6gh18xqwgn19mga63].[none:courier_status:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{030D315A-E3EA-4B36-A659-0C1AA15F8CED}' />
+    </window>
+    <window class='worksheet' name='B2B VS B2C Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9BA2F631-816A-47BB-A363-7AF3D5AF825E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Amazon Sales Dashboard'>
+      <viewpoints>
+        <viewpoint name='Average Order value'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='B2B VS B2C Revenue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Courier Status Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Monthly Sales Trand'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Order Status Distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Orders By Fullfillment Method'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sales By Category'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top 10 State By Revenue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Revenue'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Total Sold Qty'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Total orders'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='38' />
+      <simple-id uuid='{BCA5ED10-B6C7-477D-BE1E-112F32F9CCBE}' />
+    </window>
+  </windows>
+</workbook>
